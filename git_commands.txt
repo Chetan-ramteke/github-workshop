@@ -11,5 +11,6 @@ git push origin master
 git branch
 git branch dev
 git switch dev
-
+git log --oneline
+git checkout dev
 
